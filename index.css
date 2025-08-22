@@ -1,0 +1,92 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+.background {
+  background-image: url(./images/background.png);
+  background-position: center;
+  background-size: cover;
+  width: 100vw;
+  height: 100vh;
+}
+.hole {
+  background-image: url(./images/hole.png);
+  width: 200px;
+  height: 100px;
+  background-position: center;
+  background-size: cover;
+  position: relative;
+}
+.mole {
+  background-image: url(./images/mole.png);
+  width: 100px;
+  height: 95px;
+  background-size: cover;
+  position: absolute;
+  left: 50px;
+  bottom: 10px;
+}
+.main-container {
+  width: 630px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  position: absolute;
+  bottom: 100px;
+}
+.container {
+  display: flex;
+  align-items: end;
+  height: 100vh;
+  justify-content: center;
+}
+.big-container {
+  display: flex;
+  justify-content: center;
+}
+.mole:hover {
+  cursor: url("images/cursor.png"), auto;
+}
+.start-button {
+  border-radius: 30px;
+  border: 10px solid black;
+  background-color: #e4d00a;
+  width: 150px;
+  height: 50px;
+  color: black;
+}
+.Restart-button {
+  border-radius: 30px;
+  border: 10px solid #e4d00a;
+  background-color: black;
+  width: 150px;
+  height: 50px;
+  color: #e4d00a;
+}
+.Restart-button:hover {
+  cursor: pointer;
+}
+.start-button:hover {
+  cursor: pointer;
+}
+.buttons {
+  display: flex;
+  gap: 15px;
+  position: absolute;
+}
+.header {
+  position: absolute;
+  border: 3px solid black;
+  background-color: transparent;
+  height: 120px;
+  width: 240px;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  top: 100px;
+  left: 500px;
+  font-size: 40px;
+}
